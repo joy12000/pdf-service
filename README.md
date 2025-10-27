@@ -23,7 +23,7 @@ The service exposes:
 4. Start Command: `npm start`
 5. Environment variables:
    - `NODE_ENV=production`
-   - (optional) `REQUEST_LIMIT=15mb`
+   - (optional) `REQUEST_LIMIT=25mb` (defaults to 25 MB)
 
 Render already provides the required `PORT`. The service uses `@sparticuz/chromium`, so no extra system packages are required.
 

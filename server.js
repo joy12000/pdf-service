@@ -11,7 +11,8 @@ const PAGED_JS_CDN = process.env.PAGED_JS_CDN || 'https://unpkg.com/pagedjs/dist
 const app = express();
 app.use(cors());
 app.use(compression());
-app.use(express.json({ limit: process.env.REQUEST_LIMIT || '10mb' }));
+const requestLimit = process.env.REQUEST_LIMIT || '25mb';
+app.use(express.json({ limit: requestLimit }));
 
 let browserPromise;
 
